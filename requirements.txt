@@ -1,0 +1,10 @@
+tensorflow
+numpy
+pandas
+matplotlib
+pillow
+nltk
+scikit-learn
+streamlit
+tqdm
+h5py
